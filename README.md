@@ -1,6 +1,11 @@
 # AI-Powered Resume Screening Agent
 
-A beginner-friendly resume screening tool built for the Rooman 24-Hour AI Agent Challenge. It compares multiple resumes with a job description, ranks candidates, explains detected skill matches, and exports a CSV report.
+A beginner-friendly resume screening tool built for the Rooman 24-Hour AI Agent Challenge. It compares multiple resumes with a job description, ranks candidates, explains detected skill matches, and exports a CSV report
+## 🚀 Live Demo
+
+**Try the AI Resume Screening Agent here:**
+
+[Open Live Application](https://ai-resume-screening-sssrhhh.streamlit.app/)
 
 ## Features
 - Upload multiple PDF, DOCX, or TXT resumes.
