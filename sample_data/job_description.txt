@@ -1,0 +1,3 @@
+Junior Data Analyst / AI Intern
+
+We are looking for a candidate with Python, SQL, Pandas, data analysis, statistics, Excel, Power BI, and machine learning fundamentals. The candidate should be able to clean datasets, write SQL queries, perform exploratory data analysis, build visualizations, communicate findings, and use Git/GitHub. Knowledge of scikit-learn and NLP is an advantage.
